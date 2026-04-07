@@ -1,48 +1,77 @@
 # Termo de Abertura do Projeto
+O projeto consiste no desenvolvimento de um portfólio profissional para apresentação de habilidades, projetos e informações pessoais na área de desenvolvimento web.
 
-### Nome do Projeto
-Portfólio Profissional
+## Controle de Versões
+| Versão | Data | Autor | Descrição |
+|------|------|------|----------|
+| 1.0 | 07/04/2026 | Vitor Isidio | Criação do documento no GIT |
 
-### Objetivo
-Desenvolver um site de portfólio profissional para apresentar minhas habilidades, projetos e experiências na área de desenvolvimento web.
+## Objetivo
+Desenvolver um site de portfólio profissional para apresentar habilidades, projetos e experiências na área de desenvolvimento web.
 
-### Justificativa
-Este projeto tem como objetivo facilitar minha entrada no mercado de trabalho, permitindo que recrutadores visualizem meus conhecimentos e projetos de forma prática e organizada.
+## 💡 Justificativa
+Facilitar a entrada no mercado de trabalho, permitindo que recrutadores visualizem conhecimentos e projetos de forma prática e organizada.
 
-### Equipe
-Desenvolvedor: Vitor Isidio
+## Descrição do Projeto e REQs
 
-### Prazo
-Data de início: 07/04/2026
-Data de entrega: 07/04/2026
+### Descrição
+O projeto consiste em um site web com informações pessoais, habilidades, projetos e formas de contato.
 
-Duração: 1 dia
+### Requisitos Funcionais
+- Exibir informações pessoais
+- Mostrar habilidades técnicas
+- Listar projetos com links
+- Permitir acesso aos contatos (GitHub, LinkedIn, email)
 
-### Custo do Projeto
+### Requisitos Não Funcionais
+- Design simples e intuitivo
+- Carregamento rápido
 
-Apesar de ser um projeto pessoal sem custo real, foi considerado um valor estimado com base no mercado de desenvolvedor júnior para fins acadêmicos.
+## Equipe do Projeto
+- Vitor Isidio (Desenvolvedor)
 
-Carga horária: 8 horas  
-Valor por hora: R$ 40,00  
+## Gerente do Projeto
+- Vitor Isidio
 
-Custo estimado: R$ 320,00
+## Patrocinador
+sem patrocinador
 
-### Escopo do Projeto
-Página inicial com apresentação pessoal
-Seção de habilidades técnicas
-Seção de projetos desenvolvidos
-Seção de formação e experiências
-Área de contato (email e Linkedin)
+### Premissas
+- O projeto será desenvolvido individualmente
+- Uso de HTML, CSS e GitHub
 
-### Riscos
-Falta de tempo para finalizar
+### Restrições
+- Prazo curto (1 dia)
 
-## Marcos do Projeto
+## Entregáveis
+- Página Home
+- Seção Sobre Mim
+- Seção de Habilidades
+- Seção de Projetos
+- Seção de Contato
+- Código no GitHub
+- Deploy no GitHub Pages
 
-| Marco | Descrição |
+## Milestones (Marcos)
+
+- Estrutura HTML finalizada  
+- Estilização com CSS concluída  
+- Inserção de conteúdo realizada  
+- Configuração do GitHub concluída  
+- Deploy no GitHub Pages realizado  
+
+---
+
+## Riscos e Mitigações
+
+| Risco | Mitigação |
 |------|----------|
-| Marco 1 | Estrutura do HTML finalizada |
-| Marco 2 | Estilização com CSS concluída |
-| Marco 3 | Inserção de conteúdos(projetos, textos e imagens)  |
-| Marco 4 | Organização no GitHub |
-| Marco 5 | Deploy no GitHub Pages |
+| Falta de tempo | Planejamento simples e foco no essencial |
+| Dificuldade técnica | Pesquisa e uso de documentação |
+
+## Fluxo de Caixa do Projeto
+
+- Carga horária: 8 horas  
+- Valor por hora: R$ 40,00  
+
+**Custo estimado: R$ 320,00**
