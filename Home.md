@@ -43,6 +43,6 @@ Falta de tempo para finalizar
 |------|----------|
 | Marco 1 | Estrutura do HTML finalizada |
 | Marco 2 | Estilização com CSS concluída |
-| Marco 3 | Inserção de conteúdos |
+| Marco 3 | Inserção de conteúdos(projetos, textos e imagens)  |
 | Marco 4 | Organização no GitHub |
 | Marco 5 | Deploy no GitHub Pages |
