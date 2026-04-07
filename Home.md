@@ -36,3 +36,13 @@ Seção de formação e experiências
 
 ### Riscos
 Falta de tempo para finalizar
+
+## Marcos do Projeto
+
+| Marco | Descrição |
+|------|----------|
+| Marco 1 | Estrutura do HTML finalizada |
+| Marco 2 | Estilização com CSS concluída |
+| Marco 3 | Inserção de conteúdos |
+| Marco 4 | Organização no GitHub |
+| Marco 5 | Deploy no GitHub Pages |
