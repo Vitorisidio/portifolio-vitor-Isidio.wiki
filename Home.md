@@ -17,3 +17,22 @@ Data de início: 07/04/2026
 Data de entrega: 07/04/2026
 
 Duração: 1 dia
+
+### Custo do Projeto
+
+Apesar de ser um projeto pessoal sem custo real, foi considerado um valor estimado com base no mercado de desenvolvedor júnior para fins acadêmicos.
+
+Valor por hora: R$ 40,00  
+Carga horária: 80 horas  
+
+Custo estimado: R$ 3.200,00
+
+### Escopo do Projeto
+Página inicial com apresentação pessoal
+Seção de habilidades técnicas
+Seção de projetos desenvolvidos
+Seção de formação e experiências
+Área de contato (email e Linkedin)
+
+###Riscos
+Falta de tempo para finalizar
