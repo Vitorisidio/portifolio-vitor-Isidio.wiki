@@ -22,10 +22,10 @@ Duração: 1 dia
 
 Apesar de ser um projeto pessoal sem custo real, foi considerado um valor estimado com base no mercado de desenvolvedor júnior para fins acadêmicos.
 
+Carga horária: 8 horas  
 Valor por hora: R$ 40,00  
-Carga horária: 80 horas  
 
-Custo estimado: R$ 3.200,00
+Custo estimado: R$ 320,00
 
 ### Escopo do Projeto
 Página inicial com apresentação pessoal
