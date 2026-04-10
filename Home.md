@@ -57,7 +57,6 @@ sem patrocinador
 - Estrutura HTML finalizada  
 - Estilização com CSS concluída  
 - Inserção de conteúdo realizada  
-- Configuração do GitHub concluída  
 - Deploy no GitHub Pages realizado  
 
 ---
