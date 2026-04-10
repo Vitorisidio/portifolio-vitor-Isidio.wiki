@@ -41,7 +41,7 @@ sem patrocinador
 - Uso de HTML, CSS e GitHub
 
 ### Restrições
-- Prazo curto (1 dia)
+- Prazo curto (6 dia)
 
 ## Entregáveis
 - Página Home
@@ -69,8 +69,9 @@ sem patrocinador
 | Dificuldade técnica | Pesquisa e uso de documentação |
 
 ## Fluxo de Caixa do Projeto
+- Registro de domínio R$ 50,00
+- Carga horária: 48 horas  
+- Valor por hora: R$ 30,00
 
-- Carga horária: 8 horas  
-- Valor por hora: R$ 40,00  
 
-**Custo estimado: R$ 320,00**
+**Custo estimado: R$ 1.250**
